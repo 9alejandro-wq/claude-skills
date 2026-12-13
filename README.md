@@ -1,6 +1,6 @@
 # Skills de Claude
 
-Colección de skills de Claude en español, creadas para Higienova (marca de Inversiones AOS SpA). Cada skill es una carpeta con un archivo `SKILL.md`, que contiene las instrucciones que Claude sigue cuando la tarea coincide con su descripción.
+Colección de skills de Claude en español, de uso libre. Cada skill es una carpeta con un archivo `SKILL.md`, que contiene las instrucciones que Claude sigue cuando la tarea coincide con su descripción.
 
 ## Skills disponibles
 
